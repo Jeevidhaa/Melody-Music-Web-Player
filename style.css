@@ -1,3 +1,8 @@
 *{
     font-family: "Montserrat", sans-serif;
+    margin:0;
+    background-color: black;
+    color:white;
+    overflow: hidden; 
+    /* this property allows us to implement scrolling when there is too much content on the page .will apply overflow to only main content div so that only that scrolls while side bar and music player does not  */
 }
