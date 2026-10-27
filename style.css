@@ -44,4 +44,20 @@
     border-radius: 1rem;
     display:flex;
     flex-direction: column;
+    justify-content: center;
+    height: 100px;
+    margin:0.5rem 0.75rem;
+ }
+ .nav-option {
+    line-height:2.5rem;
+
+ }
+
+ .nav-option i {
+    font-size: 1.25rem;
+
+ }
+
+ .nav-option a {
+    font-size: 1rem;
  }
