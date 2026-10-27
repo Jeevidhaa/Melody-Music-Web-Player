@@ -1,4 +1,4 @@
-*{
+* {
     font-family: "Montserrat", sans-serif;
     margin:0;
     background-color: black;
@@ -7,26 +7,26 @@
     /* this property allows us to implement scrolling when there is too much content on the page .will apply overflow to only main content div so that only that scrolls while side bar and music player does not  */
 }
 
-.main{
+.main {
     display:flex;
     height: 100vh;
     border-radius: 1rem;
     
 }
- .sidebar{
-    background-color: #1f1f1f;
+ .sidebar {
+    background-color: #000;
     width: 340px;
     border-radius: 1rem;
  }
 
- .main-content{
-    background-color:#1f1f1f;
+ .main-content {
+    background-color:#121212;
     flex:1;
     /* this prop makes sure that after other divs have got their desires height, width space etc, all the remaining space goes to this flex */
     overflow:auto;
  }
 
- .music-player{
+ .music-player {
     background-color:black;
     position:fixed;
     bottom:0;
@@ -34,7 +34,14 @@
     height: 72px;
  }
 
- a{
+ a {
     text-decoration: none;
     color:white;
+ }
+
+ .nav {
+    background-color: #121212 ;
+    border-radius: 1rem;
+    display:flex;
+    flex-direction: column;
  }
