@@ -103,3 +103,7 @@ body{
  .icons i:hover{
    opacity:1;
  }
+
+ .box{
+   height:10rem;
+ }
