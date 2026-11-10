@@ -11,6 +11,7 @@ body{
     height: 100vh;
     border-radius: 1rem;
     padding:0.5rem;
+    margin-right:0.5rem;
     
 }
  .sidebar {
@@ -108,7 +109,7 @@ body{
    height:8rem; 
    background-color: #232323;
    border-radius: 0.75rem;
-   margin:0.5rem 0 0.5rem 0;
+   margin:0.75rem 0 1.75rem 0;
    padding:1rem 1rem;
  }
 
