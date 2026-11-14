@@ -141,5 +141,29 @@ body{
    background-color: #121212;
    display:flex;
    justify-content: space-between;
+   align-items:center;
+   padding: 1rem 0 1rem 0;
 
+}
+
+.sticky-nav-options{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.sticky-nav-options button{
+   margin-right:1rem;
+}
+
+.explore-badge{
+   background-color: white;
+   border-radius:5rem;
+   
+}
+
+.install-badge{
+   background-color: black;
+   color:white;
+   border-radius:5rem;
 }
