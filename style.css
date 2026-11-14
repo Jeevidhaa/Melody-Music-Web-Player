@@ -134,3 +134,12 @@ body{
    width:fit-content;
 
 }
+
+.sticky-nav{
+   position:sticky;
+   top:0; /* so that its fixed on top */
+   background-color: #121212;
+   display:flex;
+   justify-content: space-between;
+
+}
