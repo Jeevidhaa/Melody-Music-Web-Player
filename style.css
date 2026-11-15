@@ -27,7 +27,7 @@ body{
     /* this prop makes sure that after other divs have got their desires height, width space etc, all the remaining space goes to this flex */
     overflow:auto;
     border-radius: 1rem;
-    padding:0 1.5rem 5 1.5rem;
+    padding:0 1.5rem 5rem 1.5rem;
  }
 
  .music-player {
@@ -150,20 +150,41 @@ body{
    display: flex;
    justify-content: center;
    align-items: center;
+   margin-right:1rem;
 }
 
 .sticky-nav-options button{
    margin-right:1rem;
+   margin-top: 0;
 }
 
 .explore-badge{
    background-color: white;
    border-radius:5rem;
+   transition: transform 0.2s ease;
    
+
 }
+
+.explore-badge:hover{
+  transform: scale(1.05);
+}
+
+
 
 .install-badge{
    background-color: black;
    color:white;
    border-radius:5rem;
+    transition: transform 0.2s ease;
+}
+.install-badge:hover{
+  transform: scale(1.05);
+}
+
+
+@media (max-width:1000px){
+   .hide{
+      display:none;
+   }
 }
