@@ -75,7 +75,8 @@ body{
  .library{
    background-color: #121212;
    border-radius: 1rem;
-   padding-bottom:80px
+   padding: 0.5rem 0.75rem;
+   height: 100%;
  }
 
  .options{
@@ -83,8 +84,6 @@ body{
    justify-content: space-between;
    align-items: center;
    margin-top: 0.5rem;
-   height:100%;
-   padding:0.5rem 0.75rem;
  }
 
  .lib-option img{
