@@ -240,10 +240,17 @@ body{
 
 }
 
-.album{
+.song{
    width:25%
 }
 
 .player{
    width:50%
+}
+
+.player-controls{
+   width:25%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
 }
