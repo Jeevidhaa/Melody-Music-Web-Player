@@ -254,3 +254,7 @@ body{
    justify-content: center;
    align-items: center;
 }
+
+.control-icon{
+   height:1rem;
+}
