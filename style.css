@@ -237,15 +237,19 @@ body{
 
 .music-player{
    display:flex;
+   justify-content: space-between;
+   align-items: center;
 
 }
 
 .song{
-   width:25%
+   width:25%;
+   background-color:pink
 }
 
 .player{
-   width:50%
+   width:50%;
+   background-color: orange;
 }
 
 .player-controls{
@@ -257,4 +261,9 @@ body{
 
 .control-icon{
    height:1rem;
+
+}
+.controls {
+   width: 25%;
+   background-color: green;
 }
