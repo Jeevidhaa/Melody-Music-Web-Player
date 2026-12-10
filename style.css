@@ -278,7 +278,12 @@ body{
    display: flex;
    justify-content:center;
    align-items: center;
-   width:50%;
-   
+  
+
+
+}
+
+.music-progress-bar{
+    width:80%;
 
 }
