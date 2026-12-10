@@ -261,15 +261,24 @@ body{
    height:1rem;
    justify-content: center;
    align-items: center;
-   margin-right:2rem;
+   margin-right:1.75rem;
    opacity:0.7;
 
 }
 .control-icon:hover{
-   opacity: 1
+   opacity: 1;
 
 }
 .controls {
    width: 25%;
    background-color: green;
+}
+
+.progress-bar{
+   display: flex;
+   justify-content:center;
+   align-items: center;
+   width:50%;
+   
+
 }
