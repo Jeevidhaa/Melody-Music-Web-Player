@@ -291,3 +291,8 @@ body{
      cursor:pointer;   /*cursor wehn comes on the bar chnages to hand type cursor  */
 
 }
+
+/* quirksmode.org for styling and scripting sliders is a good website to teach how to implement sliding features  */
+
+/* The thumb is addressed as -webkit-slider-thumb, -moz-range-thumb, or -ms-thumb.
+The track is addressed as -webkit-slider-runnable-track, -moz-range-track, or -ms-track.*/
