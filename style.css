@@ -285,5 +285,9 @@ body{
 
 .music-progress-bar{
     width:80%;
+    /* appearance are some pre set default values of things.. for eg buttons always tick in blue colour. these can be chnaged by mentioning appearance. then it will have exactly raw look that you can edit accordingly */
+    appearance:none;
+    background-color:transparent;
+     cursor:pointer;   /*cursor wehn comes on the bar chnages to hand type cursor  */
 
 }
