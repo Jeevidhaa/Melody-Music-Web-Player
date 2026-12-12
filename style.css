@@ -296,3 +296,9 @@ body{
 
 /* The thumb is addressed as -webkit-slider-thumb, -moz-range-thumb, or -ms-thumb.
 The track is addressed as -webkit-slider-runnable-track, -moz-range-track, or -ms-track.*/
+
+.music-progress-bar::-webkit-slider-runnable-track{
+   background-color: #ddd;
+   border-radius:100px;
+   height:1rem;
+}
