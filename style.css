@@ -284,7 +284,7 @@ body{
 }
 
 .music-progress-bar{
-    width:80%;
+    width:70%;
     /* appearance are some pre set default values of things.. for eg buttons always tick in blue colour. these can be chnaged by mentioning appearance. then it will have exactly raw look that you can edit accordingly */
     appearance:none;
     background-color:transparent;
@@ -297,8 +297,17 @@ body{
 /* The thumb is addressed as -webkit-slider-thumb, -moz-range-thumb, or -ms-thumb.
 The track is addressed as -webkit-slider-runnable-track, -moz-range-track, or -ms-track.*/
 
-.music-progress-bar::-webkit-slider-runnable-track{
+.music-progress-bar::-webkit-slider-runnable-track /* the white dot */{
    background-color: #ddd;
    border-radius:100px;
-   height:1rem;
+   height:0.3rem;
+}
+
+.music-progress-bar::-webkit-slider-thumb /* the green dot */ { 
+   appearance: none;
+   height:16PX;
+   width:16px;
+   background-color: #1bd760;
+   border-radius:50%;
+   margin-top:-6px;
 }
