@@ -249,6 +249,10 @@ body{
    align-items: center;
 }
 
+.artist-name{
+   font-size: 0.7rem;
+   color:grey;
+}
 .album-art{
    height:4rem;
    margin: 0 0.75rem 0 0.5rem;
