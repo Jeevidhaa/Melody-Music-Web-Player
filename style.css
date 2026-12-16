@@ -252,6 +252,12 @@ body{
 .artist-name{
    font-size: 0.7rem;
    color:grey;
+   margin: 0;
+}
+
+.song-artist-name{
+   font-size: 1rem;
+   font-weight: 600;
 }
 .album-art{
    height:4rem;
