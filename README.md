@@ -81,8 +81,3 @@ Through this project, I explored:
 - Working with external fonts and icon libraries.
 - Understanding fixed positioning for a music player interface.
 - Recreating an existing UI as a frontend development exercise.
-
-
-<p align="center">
-  💚 Made with HTML & CSS
-</p>
